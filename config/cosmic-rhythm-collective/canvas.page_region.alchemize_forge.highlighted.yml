@@ -1,0 +1,10 @@
+uuid: cbf627cc-1fc6-4bdc-926b-c0dd6e679c7d
+langcode: en
+status: true
+dependencies:
+  theme:
+    - alchemize_forge
+id: alchemize_forge.highlighted
+region: highlighted
+theme: alchemize_forge
+component_tree: {  }

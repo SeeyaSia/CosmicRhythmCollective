@@ -1,0 +1,23 @@
+uuid: cec6052c-d0c0-47e6-90a8-91f30615ee98
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - alchemize_forge
+_core:
+  default_config_hash: JcuJcGWIzdXxy0L2PetGNd48TN-crns9YL71GM_aX2w
+id: alchemize_forge_search_form_narrow
+theme: alchemize_forge
+region: none
+weight: -3
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form (narrow)'
+  label_display: '0'
+  provider: search
+  page_id: null
+visibility: {  }

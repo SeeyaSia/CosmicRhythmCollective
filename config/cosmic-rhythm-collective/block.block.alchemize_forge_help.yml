@@ -1,0 +1,22 @@
+uuid: 91d11e3a-7101-463d-893b-7df10346ae74
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - alchemize_forge
+_core:
+  default_config_hash: Qtcaue59Ity5nZ2_axJtNJxscKycvLShA3EybL_fHYk
+id: alchemize_forge_help
+theme: alchemize_forge
+region: content
+weight: -6
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

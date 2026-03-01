@@ -1,0 +1,12 @@
+name: Canvas Bootstrap
+type: module
+description: Bootstrap 5 components for the Canvas editor.
+core_version_requirement: ^11.2
+package: Canvas
+dependencies:
+  - canvas:canvas
+
+# Information added by Drupal.org packaging script on 2026-01-28
+version: '1.0.1'
+project: 'canvas_bootstrap'
+datestamp: 1769608595

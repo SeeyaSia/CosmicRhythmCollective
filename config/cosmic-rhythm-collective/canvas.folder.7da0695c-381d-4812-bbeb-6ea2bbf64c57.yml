@@ -1,0 +1,9 @@
+uuid: 7da0695c-381d-4812-bbeb-6ea2bbf64c57
+langcode: en
+status: true
+dependencies: {  }
+name: Announcements
+configEntityTypeId: component
+weight: 0
+items:
+  - block.announce_block

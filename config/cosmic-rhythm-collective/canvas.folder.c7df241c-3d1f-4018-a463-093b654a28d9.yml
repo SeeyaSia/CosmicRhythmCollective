@@ -1,0 +1,9 @@
+uuid: c7df241c-3d1f-4018-a463-093b654a28d9
+langcode: en
+status: true
+dependencies: {  }
+name: User
+configEntityTypeId: component
+weight: 0
+items:
+  - block.views_block.who_s_new-block_1

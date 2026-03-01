@@ -1,0 +1,9 @@
+uuid: 77294702-7689-4d1e-bca0-45994b9cc14b
+langcode: en
+status: true
+dependencies: {  }
+name: Help
+configEntityTypeId: component
+weight: 0
+items:
+  - block.help_block

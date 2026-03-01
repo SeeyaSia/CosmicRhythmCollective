@@ -1,0 +1,11 @@
+uuid: e2e793d4-2c1b-401b-a854-dc9d6c622f80
+langcode: en
+status: true
+dependencies: {  }
+name: core
+configEntityTypeId: component
+weight: 0
+items:
+  - block.local_actions_block
+  - block.local_tasks_block
+  - block.page_title_block

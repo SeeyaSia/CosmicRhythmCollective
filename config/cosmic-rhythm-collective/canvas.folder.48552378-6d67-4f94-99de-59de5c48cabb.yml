@@ -1,0 +1,9 @@
+uuid: 48552378-6d67-4f94-99de-59de5c48cabb
+langcode: en
+status: true
+dependencies: {  }
+name: Webform
+configEntityTypeId: component
+weight: 0
+items:
+  - block.webform_block

@@ -1,0 +1,10 @@
+uuid: 26cc9851-119a-4a4b-af5a-fbebff073db5
+langcode: en
+status: true
+dependencies: {  }
+name: Forms
+configEntityTypeId: component
+weight: 0
+items:
+  - block.search_form_block
+  - block.user_login_block
